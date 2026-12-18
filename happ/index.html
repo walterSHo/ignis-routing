@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f9f6f1">
+<title>Ignis VPN — маршрут для Happ</title>
+<style>:root{color-scheme:light;--paper:#f9f6f1;--ink:#211915;--orange:#e96d08;--muted:#786e64;--line:#e8e0d8;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);min-height:100vh;line-height:1.5}
+header{border-bottom:1px solid var(--line)}
+.nav{max-width:1040px;margin:auto;min-height:72px;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{color:var(--ink);font-weight:800;font-size:21px;letter-spacing:-.8px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark{position:relative;display:inline-flex;justify-content:center;align-items:center;width:35px;height:35px;border:1px solid #db8c47;border-radius:50%}
+.mark::before{content:"";width:12px;height:24px;display:block;background:linear-gradient(160deg,#ffae44,#d54f00);border-radius:78% 22% 73% 27% / 54% 30% 70% 46%;transform:rotate(13deg)}
+.nav-site{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}
+.nav-site:hover{text-decoration:underline}
+main{max-width:1040px;margin:auto;padding:38px 24px 48px}
+.hero{background:radial-gradient(ellipse at 100% 0%,#542600 0,transparent 57%),#190f0b;color:#fff8f1;border-radius:28px;overflow:hidden;padding:58px clamp(24px,6vw,72px);box-shadow:0 15px 42px #32170014}
+.eyebrow{font-size:14px;color:#edb78f;font-weight:600;letter-spacing:.02em;margin:0 0 16px}
+h1{max-width:680px;font-size:clamp(35px,6vw,64px);letter-spacing:-.055em;line-height:1.03;margin:0 0 20px;font-weight:800}
+h1 span{display:block;color:#ff810f}
+.desc{font-size:clamp(16px,2.4vw,19px);color:#dfcfc4;max-width:615px;margin:0 0 30px}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:16px 24px;border-radius:12px;background:#eb720a;color:#1f1007;text-decoration:none;font-size:16px;font-weight:800;transition:background .18s,transform .18s}
+.btn-primary:hover{background:#ff942d;transform:translateY(-1px)}
+.btn-primary:active{transform:translateY(1px)}
+.btn-caption{font-size:13px;color:#d2b8a4;margin:12px 0 0}
+.manual{background:#fffdf9;border:1px solid var(--line);margin-top:20px;border-radius:24px;padding:clamp(22px,4vw,34px)}
+h2{font-size:23px;letter-spacing:-.035em;margin:0 0 10px}
+.hint-small{font-size:15px;line-height:1.65;color:var(--muted);max-width:750px;margin:0 0 20px}
+.copy-row{display:flex;gap:10px;align-items:stretch}
+.copy-input{flex:1;min-width:0;width:100%;border:1px solid var(--line);background:#f6f1eb;border-radius:10px;padding:13px;color:#493d34;font-size:13px;font-family:ui-monospace,Consolas,monospace}
+.copy-btn{white-space:nowrap;cursor:pointer;border:1px solid #d4c7bb;border-radius:10px;padding:13px 19px;background:#fffdf9;color:var(--ink);font-size:14px;font-weight:750;transition:background .18s}
+.copy-btn:hover{background:#f5e9db}
+:focus-visible{outline:3px solid #f9a557;outline-offset:3px}
+@media(max-width:560px){.nav{min-height:64px;padding:14px 16px}.brand{font-size:19px}.nav-site{font-size:12px}main{padding:20px 14px 32px}.hero{padding:36px 22px;border-radius:22px}.btn-primary{width:100%}.manual{border-radius:20px}.copy-row{flex-direction:column}.copy-btn{width:100%}.eyebrow{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="nav"><a class="brand" href="https://ignisvpn.com/ru"><span class="mark" aria-hidden="true"></span>Ignis VPN</a><a class="nav-site" href="https://ignisvpn.com/ru">На сайт Ignis ↗</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="pageTitle">
+<p class="eyebrow">Раздельная маршрутизация · Happ</p>
+<h1 id="pageTitle">Установить маршрут <span>Ignis VPN</span></h1>
+<p class="desc">Попробуем открыть Happ автоматически. Если приложение не открылось, нажмите кнопку ниже или импортируйте конфиг вручную.</p>
+<a id="openLink" class="btn-primary" href="happ://routing/onadd/eyJOYW1lIjoiSWduaXMgVlBOIiwiR2xvYmFsUHJveHkiOiJ0cnVlIiwiUm91dGVPcmRlciI6ImJsb2NrLWRpcmVjdC1wcm94eSIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MDcyNjA2MTMvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MDQxNTIyMzUvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc4NTA0NjQ0OSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOmNhdGVnb3J5LXJ1IiwiZ2Vvc2l0ZTp3aGl0ZWxpc3QiLCJnZW9zaXRlOm1pY3Jvc29mdCIsImdlb3NpdGU6YXBwbGUiLCJnZW9zaXRlOmVwaWNnYW1lcyIsImdlb3NpdGU6cmlvdCIsImdlb3NpdGU6ZXNjYXBlZnJvbXRhcmtvdiIsImdlb3NpdGU6c3RlYW0iLCJnZW9zaXRlOnR3aXRjaCIsImdlb3NpdGU6cGludGVyZXN0IiwiZ2Vvc2l0ZTpmYWNlaXQiXSwiRGlyZWN0SXAiOlsiZ2VvaXA6cHJpdmF0ZSIsImdlb2lwOmRpcmVjdCJdLCJQcm94eVNpdGVzIjpbImdlb3NpdGU6Z29vZ2xlLXBsYXkiLCJnZW9zaXRlOmdpdGh1YiIsImdlb3NpdGU6dHdpdGNoLWFkcyIsImdlb3NpdGU6eW91dHViZSIsImdlb3NpdGU6dGVsZWdyYW0iXSwiUHJveHlJcCI6W10sIkJsb2NrU2l0ZXMiOlsiZ2Vvc2l0ZTp3aW4tc3B5IiwiZ2Vvc2l0ZTp0b3JyZW50IiwiZ2Vvc2l0ZTpjYXRlZ29yeS1hZHMiXSwiQmxvY2tJcCI6W10sIkRvbWFpblN0cmF0ZWd5IjoiSVBJZk5vbk1hdGNoIiwiRmFrZUROUyI6ImZhbHNlIiwiVXNlQ2h1bmtGaWxlcyI6InRydWUifQ==">Установить конфиг <span aria-hidden="true">→</span></a>
+<p class="btn-caption">Если окно не открылось, попробуйте во внешнем браузере.</p>
+</section>
+<section class="manual" aria-labelledby="manualTitle">
+<h2 id="manualTitle">Импорт вручную</h2>
+<p class="hint-small">Скопируйте код. Откройте Happ, нажмите на шестерёнку в левом верхнем углу, выберите вкладку «Маршрут», откройте меню с тремя точками справа сверху и выберите «Импорт профиля».</p>
+<div class="copy-row"><input id="deeplinkInput" class="copy-input" aria-label="Код для импорта маршрута" readonly value="happ://routing/onadd/eyJOYW1lIjoiSWduaXMgVlBOIiwiR2xvYmFsUHJveHkiOiJ0cnVlIiwiUm91dGVPcmRlciI6ImJsb2NrLWRpcmVjdC1wcm94eSIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MDcyNjA2MTMvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MDQxNTIyMzUvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc4NTA0NjQ0OSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOmNhdGVnb3J5LXJ1IiwiZ2Vvc2l0ZTp3aGl0ZWxpc3QiLCJnZW9zaXRlOm1pY3Jvc29mdCIsImdlb3NpdGU6YXBwbGUiLCJnZW9zaXRlOmVwaWNnYW1lcyIsImdlb3NpdGU6cmlvdCIsImdlb3NpdGU6ZXNjYXBlZnJvbXRhcmtvdiIsImdlb3NpdGU6c3RlYW0iLCJnZW9zaXRlOnR3aXRjaCIsImdlb3NpdGU6cGludGVyZXN0IiwiZ2Vvc2l0ZTpmYWNlaXQiXSwiRGlyZWN0SXAiOlsiZ2VvaXA6cHJpdmF0ZSIsImdlb2lwOmRpcmVjdCJdLCJQcm94eVNpdGVzIjpbImdlb3NpdGU6Z29vZ2xlLXBsYXkiLCJnZW9zaXRlOmdpdGh1YiIsImdlb3NpdGU6dHdpdGNoLWFkcyIsImdlb3NpdGU6eW91dHViZSIsImdlb3NpdGU6dGVsZWdyYW0iXSwiUHJveHlJcCI6W10sIkJsb2NrU2l0ZXMiOlsiZ2Vvc2l0ZTp3aW4tc3B5IiwiZ2Vvc2l0ZTp0b3JyZW50IiwiZ2Vvc2l0ZTpjYXRlZ29yeS1hZHMiXSwiQmxvY2tJcCI6W10sIkRvbWFpblN0cmF0ZWd5IjoiSVBJZk5vbk1hdGNoIiwiRmFrZUROUyI6ImZhbHNlIiwiVXNlQ2h1bmtGaWxlcyI6InRydWUifQ=="><button id="copyBtn" class="copy-btn" type="button">Копировать код</button></div>
+</section>
+</main>
+<script>
+    const deeplink = 'happ://routing/onadd/eyJOYW1lIjoiSWduaXMgVlBOIiwiR2xvYmFsUHJveHkiOiJ0cnVlIiwiUm91dGVPcmRlciI6ImJsb2NrLWRpcmVjdC1wcm94eSIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MDcyNjA2MTMvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MDQxNTIyMzUvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc4NTA0NjQ0OSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOmNhdGVnb3J5LXJ1IiwiZ2Vvc2l0ZTp3aGl0ZWxpc3QiLCJnZW9zaXRlOm1pY3Jvc29mdCIsImdlb3NpdGU6YXBwbGUiLCJnZW9zaXRlOmVwaWNnYW1lcyIsImdlb3NpdGU6cmlvdCIsImdlb3NpdGU6ZXNjYXBlZnJvbXRhcmtvdiIsImdlb3NpdGU6c3RlYW0iLCJnZW9zaXRlOnR3aXRjaCIsImdlb3NpdGU6cGludGVyZXN0IiwiZ2Vvc2l0ZTpmYWNlaXQiXSwiRGlyZWN0SXAiOlsiZ2VvaXA6cHJpdmF0ZSIsImdlb2lwOmRpcmVjdCJdLCJQcm94eVNpdGVzIjpbImdlb3NpdGU6Z29vZ2xlLXBsYXkiLCJnZW9zaXRlOmdpdGh1YiIsImdlb3NpdGU6dHdpdGNoLWFkcyIsImdlb3NpdGU6eW91dHViZSIsImdlb3NpdGU6dGVsZWdyYW0iXSwiUHJveHlJcCI6W10sIkJsb2NrU2l0ZXMiOlsiZ2Vvc2l0ZTp3aW4tc3B5IiwiZ2Vvc2l0ZTp0b3JyZW50IiwiZ2Vvc2l0ZTpjYXRlZ29yeS1hZHMiXSwiQmxvY2tJcCI6W10sIkRvbWFpblN0cmF0ZWd5IjoiSVBJZk5vbk1hdGNoIiwiRmFrZUROUyI6ImZhbHNlIiwiVXNlQ2h1bmtGaWxlcyI6InRydWUifQ==';
+
+    const openLink = document.getElementById('openLink');
+    const input = document.getElementById('deeplinkInput');
+    const copyBtn = document.getElementById('copyBtn');
+    const verifiedDeeplink = deeplink;
+
+    openLink.href = verifiedDeeplink;
+    input.value = verifiedDeeplink;
+
+    setTimeout(() => {
+      window.location.href = verifiedDeeplink;
+    }, 400);
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(verifiedDeeplink);
+        } else {
+          input.select();
+          document.execCommand('copy');
+        }
+        copyBtn.textContent = 'Скопировано ✔';
+        setTimeout(() => {
+          copyBtn.textContent = 'Копировать код';
+        }, 2000);
+      } catch (e) {
+        input.select();
+      }
+    });
+  </script>
+</body>
+</html>
